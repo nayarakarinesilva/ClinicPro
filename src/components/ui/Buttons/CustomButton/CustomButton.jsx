@@ -20,10 +20,10 @@ const CustomButton = ({
       fullWidth
       sx={{
         fontWeight: 600,
-        fontSize: '15px',
+        fontSize: { xs: '12px', sm: '15px' },
         backgroundColor: background,
         color: color,
-        textTransform: 'uppercase',
+        textTransform: 'uppercas88e',
         borderRadius: '8px',
         mt: 1,
         mb: 1,

@@ -40,6 +40,7 @@ const DashboardStats = () => {
           icon={<PeopleAltIcon />}
           bgColor={'background.secondary'}
           color={'primary.main'}
+          height={{ sm: '160px', lg: '130px' }}
         />
       </Box>
 
@@ -51,6 +52,7 @@ const DashboardStats = () => {
           icon={<AssignmentIcon />}
           bgColor={'background.active'}
           color={'success.main'}
+          height={{ sm: '160px', lg: '130px' }}
         />
       </Box>
 
@@ -62,6 +64,7 @@ const DashboardStats = () => {
           icon={<PersonAddIcon />}
           bgColor={'warning.light'}
           color={'warning.main'}
+          height={{ sm: '160px', lg: '130px' }}
         />
       </Box>
     </>

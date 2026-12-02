@@ -12,6 +12,8 @@ import { usePatientsStore } from '@/store/usePatientsStore/usePatientsStore';
 import TableConsultation from './components/TableConsultation';
 import { getPagination } from '@/helpers/paginationHelper';
 import { getAllAppointments } from '@/helpers/getAllAppointments';
+import EmptyState from '@/components/ui/EmptyState/EmptyState';
+import EventBusyIcon from '@mui/icons-material/EventBusy';
 
 const ConsultationsContainer = () => {
   // Guarda qual página está selecionada
@@ -48,7 +50,7 @@ const ConsultationsContainer = () => {
         spacing={1}
         sx={{
           display: 'flex',
-          flexDirection: 'row',
+          flexDirection: { xs: 'column', sm: 'row' },
           justifyContent: 'space-between',
           alignItems: 'center',
         }}
@@ -64,7 +66,7 @@ const ConsultationsContainer = () => {
         </Box>
       </Stack>
       <Grid container spacing={2}>
-        <Grid size={4}>
+        <Grid size={{ xs: 12, sm: 4 }}>
           <InfoCard
             subtitle={'Consultas de hoje'}
             value={appointmentsToday.length}
@@ -74,7 +76,7 @@ const ConsultationsContainer = () => {
             height={'100px'}
           />
         </Grid>
-        <Grid size={4}>
+        <Grid size={{ xs: 12, sm: 4 }}>
           <InfoCard
             subtitle={'Concluídas'}
             value={appointmentsCompleted.length}
@@ -84,7 +86,7 @@ const ConsultationsContainer = () => {
             height={'100px'}
           />
         </Grid>
-        <Grid size={4}>
+        <Grid size={{ xs: 12, sm: 4 }}>
           <InfoCard
             subtitle={'Canceladas'}
             value={appointmentsCanceled.length}
@@ -99,9 +101,14 @@ const ConsultationsContainer = () => {
         {paginatedItems.length > 0 ? (
           <TableConsultation appointments={paginatedItems} />
         ) : (
-          <Box>
-            <Typography>Não há consultas agendadas</Typography>
-          </Box>
+          <EmptyState
+              title="Nenhuma consulta agendada"
+              icon={
+                <EventBusyIcon
+                  sx={{ fontSize: 36, color: 'text.muted' }}
+                />
+              }
+            />
         )}
 
         {totalPages > 0 && (

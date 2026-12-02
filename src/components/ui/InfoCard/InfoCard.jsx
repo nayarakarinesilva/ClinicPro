@@ -18,7 +18,7 @@ const InfoCard = ({
         display: 'flex',
         flexDirection: 'row',
         p: 2,
-        gap: 3,
+        gap: 2,
         borderColor: 'border.default',
         backgroundColor: 'background.default',
         borderRadius: 2,
@@ -29,8 +29,8 @@ const InfoCard = ({
         sx={{
           backgroundColor: bgColor,
           color: color,
-          width: '45px',
-          height: '45px',
+          width: '40px',
+          height: '40px',
           borderRadius: '12px',
           display: 'flex',
           alignItems: 'center',
@@ -45,6 +45,7 @@ const InfoCard = ({
             textTransform: 'uppercase',
             color: 'text.muted',
             fontWeight: 600,
+            fontSize: { md: '14px', lg: '16px' },
           }}
         >
           {title}
@@ -54,14 +55,14 @@ const InfoCard = ({
             textTransform: 'uppercase',
             color: 'text.primary',
             fontWeight: 600,
-            fontSize: '30px',
+            fontSize: { xs: '22px', sm: '24px' },
           }}
         >
           {value}
         </Typography>
         <Typography
           sx={{
-            fontSize: '15px',
+            fontSize: '14px',
             color: 'text.muted',
           }}
         >

@@ -57,7 +57,7 @@ const AddConsultation = () => {
           variant="outlined"
           sx={{
             width: '100%',
-            height: 600,
+            height: { xs: 650, sm: 600 },
             borderColor: 'border.default',
             backgroundColor: 'background.default',
             borderRadius: 2,
@@ -190,9 +190,9 @@ const AddConsultation = () => {
               <Box
                 sx={{
                   display: 'flex',
-                  flexDirection: 'row',
-                  width: '60%',
-                  gap: 2,
+                  flexDirection: { xs: 'column', sm: 'row' },
+                  width: '100%',
+                  gap: { xs: 0, sm: 2 },
                   alignItems: 'center',
                   justifyContent: 'center',
                   margin: '0 auto',

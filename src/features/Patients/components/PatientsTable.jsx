@@ -22,7 +22,8 @@ const PatientsTable = ({ patients }) => {
           border: '1px solid #e0e0e0',
           borderRadius: 2,
           boxShadow: 'none',
-          overflow: 'hidden',
+          overflowX: 'auto',
+          overflowY: 'hidden',
         }}
       >
         <Table stickyHeader aria-label="tabela">
