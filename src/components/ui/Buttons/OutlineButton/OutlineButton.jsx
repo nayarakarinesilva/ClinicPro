@@ -10,7 +10,7 @@ const OutlineButton = ({ children, onClick, type }) => {
       fullWidth
       sx={{
         fontWeight: 600,
-        fontSize: '16px',
+        fontSize: { xs: '14px', sm: '16px' },
         backgroundColor: 'background.default',
         textTransform: 'uppercase',
         borderRadius: '8px',
@@ -18,8 +18,8 @@ const OutlineButton = ({ children, onClick, type }) => {
         mb: 1,
         minHeight: '45px',
         color: 'text.secondary',
-        border:'1px solid',
-        borderColor:'text.muted'
+        border: '1px solid',
+        borderColor: 'text.muted',
       }}
     >
       {children}

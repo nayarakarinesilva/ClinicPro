@@ -8,12 +8,13 @@ import {
   Pagination,
   Stack,
   TextField,
-  Typography,
 } from '@mui/material';
 import SearchIcon from '@mui/icons-material/Search';
 import { usePatientsStore } from '@/store/usePatientsStore/usePatientsStore';
 import PatientsTable from '@/features/Patients/components/PatientsTable';
 import { getPagination } from '@/helpers/paginationHelper';
+import EmptyState from '@/components/ui/EmptyState/EmptyState';
+import GroupOffIcon from '@mui/icons-material/GroupOff';
 
 const PatientsContainer = () => {
   // Guarda qual página está selecionada
@@ -48,7 +49,7 @@ const PatientsContainer = () => {
           flexDirection: 'row',
           width: '100%',
           alignItems: 'center',
-          gap: 8,
+          gap: { xs: 1, sm: 4, lg: 8 },
           mb: 2,
         }}
       >
@@ -83,9 +84,15 @@ const PatientsContainer = () => {
         {filteredPatients.length > 0 ? (
           <PatientsTable patients={paginatedItems} />
         ) : (
-          <Box>
-            <Typography>Nenhum paciente encontrado</Typography>
-          </Box>
+          <EmptyState
+            title="Nenhum paciente encontrado"
+            icon={
+              
+              <GroupOffIcon
+                sx={{ fontSize: 36, color: 'text.muted' }}
+              />
+            }
+          />
         )}
       </Box>
 

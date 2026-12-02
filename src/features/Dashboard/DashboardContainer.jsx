@@ -28,11 +28,15 @@ const DashboardContainer = () => {
         <DashboardStats />
       </Grid>
 
-      <Grid container spacing={2}>
-        <Grid size={7}>
+      <Grid
+        container
+        spacing={2}
+        sx={{ display: 'flex', flexDirection: { xs: 'column', sm: 'row' } }}
+      >
+        <Grid size={{ xs: 12, md: 6, lg: 7 }}>
           <RecentPatients />
         </Grid>
-        <Grid size={5}>
+        <Grid size={{ xs: 12, md: 6, lg: 5 }}>
           <DashboardCalendarDay />
         </Grid>
       </Grid>

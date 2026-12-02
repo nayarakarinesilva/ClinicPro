@@ -10,6 +10,7 @@ import CustomModal from '@/components/ui/CustomModal/CustomModal';
 import { usePatients } from '../hooks/usePatients';
 import { usePatient } from '../hooks/usePatient';
 import ArrowBackIcon from '@mui/icons-material/ArrowBack';
+import OutlineButton from '@/components/ui/Buttons/OutlineButton/OutlineButton';
 
 const DeletePatient = () => {
   const { id } = useParams();
@@ -98,13 +99,12 @@ const DeletePatient = () => {
             </Box>
             <Box sx={{ mt: 5 }}>
               <Box sx={{ display: 'flex', gap: 2 }}>
-                <CustomButton
-                  background="button.disabled"
-                  color="text.secondary"
+                <OutlineButton
+                  type="button"
                   onClick={handleClose}
                 >
                   Cancelar
-                </CustomButton>
+                </OutlineButton>
                 <CustomButton
                   onClick={() => handleDelete(id)}
                   background="error.main"

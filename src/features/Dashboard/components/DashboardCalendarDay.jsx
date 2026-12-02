@@ -3,8 +3,8 @@ import React from 'react';
 import { usePatientsStore } from '@/store/usePatientsStore/usePatientsStore';
 import { getAllAppointments } from '@/helpers/getAllAppointments';
 import StatusChip from '@/components/ui/StatusChip/StatusChip';
-import EventAvailableIcon from '@mui/icons-material/EventAvailable';
 import EmptyState from '@/components/ui/EmptyState/EmptyState';
+import EventBusyIcon from '@mui/icons-material/EventBusy';
 
 const DashboardCalendarDay = () => {
   const listPatients = usePatientsStore((state) => state.patientsList);
@@ -74,7 +74,7 @@ const DashboardCalendarDay = () => {
           <EmptyState
             title="Não há pacientes agendados para hoje"
             icon={
-              <EventAvailableIcon sx={{ fontSize: 36, color: 'text.muted' }} />
+              <EventBusyIcon sx={{ fontSize: 36, color: 'text.muted' }} />
             }
           />
         )}

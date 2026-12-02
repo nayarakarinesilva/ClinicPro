@@ -14,7 +14,7 @@ const InfoCard = ({
     <Paper
       variant="outlined"
       sx={{
-        height: { sm: '160px', lg: height },
+        height: height,
         display: 'flex',
         flexDirection: 'row',
         p: 2,
@@ -45,7 +45,7 @@ const InfoCard = ({
             textTransform: 'uppercase',
             color: 'text.muted',
             fontWeight: 600,
-            fontSize: { xs: '14px', sm: '16px' },
+            fontSize: { md: '14px', lg: '16px' },
           }}
         >
           {title}
@@ -55,7 +55,7 @@ const InfoCard = ({
             textTransform: 'uppercase',
             color: 'text.primary',
             fontWeight: 600,
-            fontSize: { xs: '24px', sm: '26px' },
+            fontSize: { xs: '22px', sm: '24px' },
           }}
         >
           {value}
